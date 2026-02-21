@@ -1,0 +1,178 @@
+@CallExternalApi_HostAddress = https://localhost:7049
+
+GET {{CallExternalApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+@id=2
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls/{{id}}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls/{{id}}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls/{{id}}
+
+###
+
+@include=false
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/roles?include={{include}}
+
+###
+@includeDelete=true
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/roles?includes={{includeDelete}}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/roles?includeDelete={{includeDelete}}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/roles
+
+###
+@id=1
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/question?id={{id}}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/question?id={{id}}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/question?id={{id}}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/question?id={{id}}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/question?id={{id}}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/question?id={{id}}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/question?id={{id}}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/question?id={{id}}
+
+###
+@id=1
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls/{{id}}/questions?PageSize=3
+
+###
+@id=1
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls/{{id}}/questions
+
+###
+@id=1
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls/{{id}}/questions?pgesize=3&pgenum=2
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls/{id}/questions
+
+###
+
+POST {{CallExternalApi_HostAddress}}/api/surveybasket/auth
+Content-Type: application/json
+
+{
+  "email" : "admin@survey-basket.com",
+  "password" :"Amoori9999$"
+}
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+GET {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+
+###
+
+POST {{CallExternalApi_HostAddress}}/api/surveybasket/polls
+Content-Type: application/json
+
+{
+  "title": "Add new +=+=",
+  "summary": "summaryTest" ,
+  "startsAt" : "2026-02-21",
+  "endsAt" : "2027-03-09"
+}
+
+###
+@id = 2
+PUT {{CallExternalApi_HostAddress}}/api/surveybasket/polls/{{id}}
+Content-Type: application/json
+
+{
+  "title": "Add new +=+=+=",
+  "summary": "summaryTestUpdate" ,
+  "startsAt" : "2026-02-22",
+  "endsAt" : "2027-03-09"
+}
+
+###
+@id = 2
+DELETE {{CallExternalApi_HostAddress}}/api/surveybasket/polls/{{id}}
+
+###
+
+POST {{CallExternalApi_HostAddress}}/
+
+###
